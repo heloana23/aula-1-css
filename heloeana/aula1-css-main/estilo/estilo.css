@@ -1,0 +1,24 @@
+/* remove margens padrão do navegador */
+body{
+    margin:0
+    font-family:Arial , sans-serif;
+    background-color: white;
+    color:black;
+}
+/* cabeçalho do site */ 
+header{
+    background-color: #04557a;
+    padding:20px;
+    text-align: center;
+}
+/*menu*/
+nav a{
+    color:rgb(0, 0, 0);
+    text-decoration: none;
+    margin:10px;
+    font-weight: bold:
+}
+/* efeito quando passar o mouse*/
+nav a:hover{
+    color:rgb(255, 0, 149);
+}
